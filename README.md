@@ -1,0 +1,2 @@
+# QTG-Servidor
+Com Servidor
